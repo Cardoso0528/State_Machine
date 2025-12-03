@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  state-machine-converter:
+    build: .
+    container_name: state-machine-converter
+    volumes:
+      - ./input:/app/input
+      - ./output:/app/output
+    environment:
+      - NEUMOTRON_API_KEY=${NEUMOTRON_API_KEY}
+      - NEUMOTRON_API_URL=${NEUMOTRON_API_URL}
+    env_file:
+      - .env
+    stdin_open: true
+    tty: true
+

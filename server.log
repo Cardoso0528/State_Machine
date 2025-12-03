@@ -1,0 +1,234 @@
+============================================================
+State Machine to Circuit Converter Web Server
+============================================================
+Starting server on http://127.0.0.1:5000
+Open your browser and navigate to the URL above
+============================================================
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 143-516-243
+ * Detected change in '/Users/theboii/Digital Extra/utils/digitaljs_renderer.py', reloading
+============================================================
+State Machine to Circuit Converter Web Server
+============================================================
+Starting server on http://127.0.0.1:5000
+Open your browser and navigate to the URL above
+============================================================
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 143-516-243
+127.0.0.1 - - [24/Nov/2025 14:40:31] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2025 14:40:32] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3fd318d1_b33c_438d_ac20_3c9d7ef615c5__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:32] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5132204f_fb03_4b8c_bd8f_3af2dfb74c15__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:32] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5717cf14_7a28_48f5_8367_5aabb2591124__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:32] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__08aa4256_4d66_456c_9670_8891bbe56598__3 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:32] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__cc2c9296_9e54_4ff2_a87b_4721dbc831c6__4 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:32] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__28e8857b_6b3b_493f_b29f_8d0497bd5356__5 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:34] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ecf0504d_c44a_489f_b6a1_47f2b2d1d069__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:34] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1acc26c4_a76d_448d_9b58_2e2c5c9e08a7__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:34] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__37c52457_7eda_42a1_bf21_d205bb17db19__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:34] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b9f3ea49_69ec_463f_9137_499efb11b23d__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:34] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__16fdcee3_f4fc_4d50_892f_d4bf52bc0ac7__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:34] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__922b875e_b550_4229_a3b8_6afe1f830de4__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:34] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__52849db2_3a6a_4b5c_9b4b_f70ff9352619__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:34] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5fb32212_e8a7_4714_8e19_a7e84f3bdc3a__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:34] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2dae8210_ebb6_46a6_b580_3170284232c0__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:34] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__88d2132d_bce2_4604_85f3_a09dd28ca13b__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:34] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8933cf34_e2cb_41b9_a47e_2fb549370826__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:34] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2838ec21_1687_4a7f_b531_d9d0f45092da__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:35] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__38e8dd02_0511_45a0_bc4c_5af44eb24a4f__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:35] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__492814c4_8a32_4757_a5a6_98e4a8e56262__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:35] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d7b46747_26f1_41b6_b27b_1f5d6738965e__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:35] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5b9bdc78_bda8_4c19_aeb6_8e36529686d7__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:35] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a4ca039c_7500_4176_86c6_06bdb6b64db4__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:35] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f89dea54_39c8_4b06_af2c_be221b09f022__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:35] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e19585c5_b76b_42a3_a0cf_a4a0b6b7df83__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:35] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__635338ea_847b_4019_b2ed_c172edfe8bc3__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:35] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__de200ce9_4b35_4975_a102_d50ff0f774aa__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__cd20f942_9a2c_4ac2_a186_923f663d5baf__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__09c03d7e_ff01_4193_ad31_aa33b9633da2__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__7de6dfae_42c4_4c02_800f_c05daa2d822f__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2892ca20_fad5_453b_afed_b4a915c54449__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__02da49fb_dac8_4e07_a71b_58d61c4c1768__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2ca22f70_9ce8_4242_b5d6_5044569238f1__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1dce4b2c_84f9_4677_bb4a_238f56155f0a__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ade75e95_bd9c_4f45_b0b3_6e6150f7be0c__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a8cfd9aa_e1dc_4968_a469_48966d7a7efc__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a0ae6f2b_2a12_46cc_8f4e_1f652f77a190__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2dd1c854_6f9b_4824_9678_392f2f167eb6__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__deb54d46_bba6_452d_acee_5ea7804a1903__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1c1a3e06_b65d_4c1b_9672_360e47e07427__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d74547fa_1d11_4c6e_8fd9_dfd9edea9c4f__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__92956151_5c6f_4b97_9ac5_bee5e8ea33ed__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e0b5139f_f8e0_4927_b0fb_2c470873260b__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__07a3f434_5883_4200_ac7c_dd4d89644247__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__57f13fe8_d355_4166_86fc_a8622b288834__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__03cf1c64_963a_4cf0_a572_8a5bdeb685db__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__bc32214b_6a30_4d4e_8533_f8117fc33c4f__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:40:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f2994381_7c73_4fca_88ee_25097d5fa8f9__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:18] "POST /api/convert HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2025 14:41:18] "GET /api/output/state_machine.html HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2025 14:41:19] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8067bcde_0446_4738_8b27_16175acd1aa3__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:19] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ba2e3318_4084_4363_9d36_9be0c701c1b5__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:19] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2cd8d301_e403_4b26_96dc_86c789b7cf93__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:19] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d39bfa42_a614_41e9_b367_55e4a736f30d__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:19] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__84903e0b_4c17_4211_afb0_46c51a8b133a__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:19] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__973a852f_4c3a_4fbf_a7d9_c299d01cfdfe__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:19] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5873c3f0_946e_4a03_b3b1_f20eab60b1fc__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:19] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__621fad46_13c4_475f_822a_2b6a36305860__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:19] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ef05d72b_2424_4389_be95_7ac632b692b8__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:19] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c783a93c_64bc_4251_9474_63b47ae36f32__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:19] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c3ad6c51_7f05_44a6_bd81_11ff7bf310bc__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:19] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__75fb030b_a365_4e83_8a8c_1d42cf183b0b__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:20] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2d3f5ec0_54f4_4ca3_a905_a80ccdb0cde2__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:20] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e0179afc_8594_4ce0_abea_988eb1d58bbd__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:20] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__bea1866c_72c3_47ef_b7e6_d5b59ec2ca94__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:20] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b08abdd0_c2a3_4701_97c9_f061cb2bf154__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:20] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f9b0003f_fe83_43df_ba51_9a4f2b828e3e__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:20] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__099364bf_9c2d_46ec_9fcc_af61f8b23444__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:20] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__fffa4ef1_e4fd_4d8c_9dee_f147fa415cb7__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:20] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2d0fcb7e_b79f_4977_a3df_80a7e13bccec__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:20] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b31d267f_95b8_43ff_9f52_97a53174d95b__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:20] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e562dcfe_230c_4dfa_8eb6_09fcdf55fe26__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:20] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8ad7796c_750f_44a9_9cfd_89aeb6ebc0a8__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:20] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a623a27b_530d_49e4_92fa_f8df5b6eab72__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e4daae72_099c_4f4e_a2fc_5224b2746210__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__4a1e2a09_7dcb_4095_a632_573807fc94f6__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__38600a4a_5c87_4e1f_bda3_77996ea9ff25__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__6c0378b8_8531_4925_90ac_2f31ee933132__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c90dfde7_98d3_4d01_ae13_51515b82bbba__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a1567eb8_0cf9_421f_baa9_e313f1e41386__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d8cd04e5_48c0_4700_8e56_0662b3877a85__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2426c876_8c4c_4e73_ab36_f0bc125a0a8f__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__511d08e5_c66f_45ff_807f_f707d2e365ca__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__4629a3ae_0913_465e_beb0_21d407a8c6e5__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__921ed0ba_3dc2_41d7_95b5_31fc8db362ef__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__29d1cf16_ee6f_445b_aef3_e1b33fb7fc62__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c5037a08_9c99_4d21_bf8f_bc9878fac95b__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ddbe4fd6_cffd_4e10_921d_1a9eafed80ae__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c23825ad_98ca_4530_ab2c_e13819f68dd1__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:41] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2025 14:41:41] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8cb881ee_021d_456a_95bc_98c573c63ee2__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:41] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__fdd4c3d3_cf69_4b63_b65c_94a4895dbdab__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:41] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a02e1a9c_30db_4dd0_9370_58aca4370adf__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:41] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__64eb6177_0935_4505_bcb9_f5e638019073__3 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:41] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5c468ff9_e30a_4455_9a72_bb63c5e30762__4 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:41] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f4de5730_9323_4ba7_bf1e_aec6d11f8145__5 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:42] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2842fdae_c8b3_4447_b498_9fa814d5aae7__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:42] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__85d44c22_2130_4da6_a794_a39f1a61e3db__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:42] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ab14e6b9_e13f_4ff4_b4d6_f1668b97f347__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:42] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__0640fd16_6ee5_4ca9_9b55_1b1f5c8e614e__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:42] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__db8fcc61_da51_4dfa_89f9_bd8c539ac6c9__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:42] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__73a69cc6_2aac_42ae_a12f_08b09ac39b2a__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:43] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d6819792_0320_43b8_8364_e945ac00eb17__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:43] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a9127cf6_1be8_4179_ae7e_3d9dcfc5afe4__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:43] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__fbb712bf_7463_4bce_8ddb_6e40cda1ad71__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:43] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b85fb648_9562_4768_8afc_b036f52e420f__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:43] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5e78d88d_658a_4883_b2fc_f283549128ea__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:43] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__cbfba7a9_beac_49c9_853f_4b26c0b20725__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:43] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c23b8ef1_41c8_45ba_8c72_d7ed432298fc__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:43] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b68cde6a_0500_482d_b2b2_642e4470cd65__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:43] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1ccbeb91_b5de_4ee0_b72a_1d05bbe2f65d__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:43] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b6774d98_e77f_4c49_87bd_f41333c5e8d4__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:43] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c9471308_0a46_480e_8a41_e006c0afe0aa__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:43] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__7068a675_7219_4bf5_b7a0_783d0754b872__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:44] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5c4d085f_c910_477d_b1b8_2eb014a4b92e__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:44] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ff2643a9_4390_48d9_b8de_b9f60523c91d__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:44] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c81caaeb_3562_4f75_96da_27847235baef__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:44] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__7ea5e901_9912_41d6_9a04_9a2d23eb54d8__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:44] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9d96b752_d125_43f0_b641_fdd28f32e03f__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:44] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2eab2431_0b38_45bd_9a6f_dfeb6dffa82e__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:44] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__7a873d55_3d7b_4cce_8ed3_3ced096f336e__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:44] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f0072443_2456_4452_a33e_3298b4759055__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:44] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c6def8ea_c856_40ce_b043_f3d302711d7d__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:44] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8118130a_fa6d_4514_b17e_7c920f007828__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:44] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__6507d513_3fac_400c_b69c_db0af7a61080__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:44] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__52d34a6b_1da6_4249_98de_c405835db537__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:45] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__cabce962_483d_4074_b702_16bcc9a637ad__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:45] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d51c3561_16e9_4601_af0b_7e9a67b64727__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:45] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__54161cb1_2024_4b05_9c73_12afe163f523__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:45] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c6615f05_3bbd_421e_9f4f_dbe6bda0b869__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:45] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c7084097_e4ce_4ab6_acbd_68e82d71245a__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:45] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__63343760_d8e3_4fc2_86ca_be292914588b__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:45] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b415cce9_8447_4045_b791_0ce987fa4210__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:45] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__596c51a1_1184_4421_8f4d_c52ee2f86ed2__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:45] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__abe3f1ec_8f3b_4466_a3e1_7bc0044b4091__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:46] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f06c9518_2156_4bc3_a2a1_0ec1ee14261e__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:46] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ebab40f7_eeed_4b40_9037_2a34d6dacb61__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:46] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3e1be340_1be3_4841_a890_05e76efacbae__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:46] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c66e08bb_5b08_417f_b4de_fec8a5b1969e__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:46] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__df307414_0237_4562_b48c_2a58db63d8d8__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:46] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f014b5e2_bc24_42bf_95ab_c8aa35aadbdf__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:46] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f0f8a398_2919_4960_a6fe_9a3ff4ebb4e8__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:46] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c659e19b_7dc8_4154_a49e_f33babf4c4ae__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:46] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e2cc2c67_e090_4805_9995_48b6048f11a5__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:46] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__fd22aede_0fc4_41e9_b51a_ee1ade0b2b2a__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:46] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2fd08036_a6e3_412e_a3cd_ec4434a6de24__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:46] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e3a2d2ba_4afe_43af_9a54_6ddd379dfac4__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:46] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e952b8fc_af83_4d9a_96ed_c9b6c9e58c60__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:46] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a9fa4b06_f08f_4db7_85d4_0bbbd764a762__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:46] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f2876ad2_5a03_468b_ad73_67de9ea4b8f3__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:47] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__52c2c28d_bd4e_4cd7_857f_1d7f339a313a__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:47] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__495d0ee0_8d6c_4c92_bf8c_e15e2bc206bb__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:47] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d0f0ab3c_b1fc_4eec_b699_ef176e3f131f__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:47] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2f3a57e3_72bf_4d95_8ca1_f3537a2d6e59__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:47] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f3270035_b005_426c_93a6_ce071c354f00__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:47] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__38df3e8e_7a6d_4e25_ae10_4727af1a9876__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:47] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ed429eb3_7435_4f91_b977_86105bcc5e35__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:47] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__54129cbf_9605_4bd0_9a86_42e025c9e402__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:41:47] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__7d0f69ee_bbc4_4eae_a4ad_8f313d9849fd__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:42:18] "[35m[1mPOST /api/convert HTTP/1.1[0m" 500 -
+127.0.0.1 - - [24/Nov/2025 14:42:39] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:43:16] "POST /api/convert HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2025 14:43:16] "GET /api/output/state_machine.html HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2025 14:43:17] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a729e392_161f_4314_a98f_4d9e5bc1543e__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:43:17] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5b5f847a_b01c_4b32_9f79_392e0f3b84bc__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:43:17] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__783f3b66_dfef_4823_8b89_6ede0a6621bb__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:43:18] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ceb3b9fe_e4a5_4ba1_8e62_f008c5a9e245__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:43:18] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b3c73364_9f17_4b8f_9b9e_0e1619b6c803__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:43:18] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__0f986bf2_1fd7_4baa_a33f_7b72d9c3c586__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:43:18] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__85d1aa99_caca_4f22_8de1_28640a5464fd__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:43:18] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a9889e78_8032_4716_9c92_42078b928177__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:43:18] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__85f0e9b2_6d47_49b1_a80f_34b8e726effc__2 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:43:19] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__93f4a788_ed5a_4480_8aa0_9136b44c2cae__0 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:43:19] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__6d95893a_4ff9_47d6_aa31_11af41db0e30__1 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Nov/2025 14:43:19] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__400df7f4_5c70_4dbc_89a2_cd15db9aeb33__2 HTTP/1.1[0m" 404 -
+ * Detected change in '/Users/theboii/Digital Extra/utils/digitaljs_renderer.py', reloading
+============================================================
+State Machine to Circuit Converter Web Server
+============================================================
+Starting server on http://127.0.0.1:5000
+Open your browser and navigate to the URL above
+============================================================
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 143-516-243
+ * Detected change in '/Users/theboii/Digital Extra/utils/digitaljs_renderer.py', reloading
+============================================================
+State Machine to Circuit Converter Web Server
+============================================================
+Starting server on http://127.0.0.1:5000
+Open your browser and navigate to the URL above
+============================================================
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 143-516-243
+ * Detected change in '/Users/theboii/Digital Extra/utils/digitaljs_renderer.py', reloading
+============================================================
+State Machine to Circuit Converter Web Server
+============================================================
+Starting server on http://127.0.0.1:5000
+Open your browser and navigate to the URL above
+============================================================
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 143-516-243
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
